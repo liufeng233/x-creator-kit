@@ -1,0 +1,4 @@
+# x-creator-kit runtime dependencies (Python 3.9+)
+# Installed by scripts/install.sh into ./.venv
+# Only Pillow is needed — humanize_audit.py and thread_splitter.py are pure stdlib.
+Pillow>=10.0.0

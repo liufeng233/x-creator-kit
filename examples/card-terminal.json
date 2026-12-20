@@ -1,0 +1,10 @@
+{
+  "type": "terminal",
+  "theme": "terminal",
+  "size": "landscape",
+  "title": "bash — humanize_audit",
+  "prompt": "$",
+  "code": "$ python scripts/humanize_audit.py draft.md\n在当今这个快节奏的时代，AI 工具已经成为了每个创作者的必备神器！\n# 扫描 12 类 AI 套话规则…\nSlop score: 88/100 — 爆表 AI 味 · 必须重写\n→ 已生成 8 条逐行改写建议，逐行对比见 report.md\n! 建议先删掉“首先…其次…再次…最后”和说教式结尾",
+  "footer": "github.com/liufeng233/x-creator-kit",
+  "output": "out/card-terminal.png"
+}

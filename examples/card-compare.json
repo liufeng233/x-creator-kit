@@ -1,0 +1,13 @@
+{
+  "type": "compare",
+  "theme": "light",
+  "size": "landscape",
+  "title": "同一段草稿，改前 vs 改后",
+  "label": "humanize_audit.py",
+  "before_label": "BEFORE · AI 味 88",
+  "after_label": "AFTER · AI 味 0",
+  "before": "在当今这个快节奏的时代，AI 工具已经成为了每个创作者的必备神器！值得一提的是，这款开源工具赋能了无数独立开发者，真正实现了内容生产到流量变现的完整闭环。",
+  "after": "昨晚 11 点，我把第 4 个 Skill 推上了 GitHub。零 API Key，装上就能跑。4 个包，每个脚本都在本地实测过。",
+  "footer": "github.com/liufeng233/x-creator-kit",
+  "output": "out/card-compare.png"
+}

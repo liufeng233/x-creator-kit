@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local outputs / scratch renders (keep the repo free of generated junk)
+out/
+tmp/
+test_out/
+*.tmp
+*.log
+plan.json
+plan.md
+report.md
+audit.json

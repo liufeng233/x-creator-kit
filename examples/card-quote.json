@@ -1,0 +1,11 @@
+{
+  "type": "quote",
+  "theme": "dark",
+  "size": "landscape",
+  "label": "核心观点",
+  "text": "免费的不一定差。能跑通、能复现、装完就能用的，才叫工具。",
+  "author": "9527",
+  "handle": "@fgnb_666",
+  "footer": "github.com/liufeng233/x-creator-kit",
+  "output": "out/card-quote.png"
+}
